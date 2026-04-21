@@ -1,0 +1,44 @@
+## --- JETBRAINS RIDER SPECIFIC ---
+.idea/
+*.sln.iml
+# Optionally allow project dictionary or run configurations
+# !.idea/dictionaries
+# !.idea/runConfigurations
+
+## --- .NET / C# SPECIFIC ---
+bin/
+obj/
+publish/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- WEB / FRONT-END SPECIFIC ---
+node_modules/
+dist/
+out/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## --- ASP.NET CORE SPECIFIC ---
+# Comment out if you WANT to commit your local development settings
+appsettings.Development.json
+# Secrets should never be committed
+secrets.json
+
+## --- OS SPECIFIC ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## --- TOOLS & CACHE ---
+.tools/
+.vs/
+.base/
+_ReSharper.Caches/
+*.php.ser
